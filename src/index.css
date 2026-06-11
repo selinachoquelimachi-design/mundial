@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Contenedor de la letra S con CSS Grid */
+.letra-s {
+  display: grid;
+  grid-template-columns: repeat(5, 36px);
+  grid-template-rows: repeat(5, 36px);
+  gap: 4px;
+  padding: 6px;
+  width: min-content;
+}
+
+/* Todas las cajas del píxel */
+.caja {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background-color: transparent;
+  cursor: default;
+  transition: background-color 0.1s ease;
+}
+
+/* Cajas que forman la letra S (en color amarillo examen) */
+.caja.activa {
+  background-color: #facc15 !important;
+  border: 1px solid #cbd5e1 !important;
+  border-color: #eab308 !important;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.caja:hover {
+  filter: brightness(0.9);
+}
+
+/* Animación suave */
+.animate-pulse-slow {
+  animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .85;
+  }
+}
